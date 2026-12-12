@@ -33,7 +33,8 @@
 
 ## 兼容性
 
-- 最低支持：Android 11（API 30）
+- 6.0 起最低支持 Android 12（API 31）
+- 需要支持 libxposed API 102 的框架
 - 目标版本：Android 16（API 36）
 - 已测试设备：一加 13、一加 9R、一加 ACE5 至尊版、部分小米和三星设备
 
